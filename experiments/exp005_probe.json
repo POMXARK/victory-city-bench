@@ -1,0 +1,79 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5080",
+  "gpu_upload_supported": true,
+  "timestamp_freq_hz": 1000000000,
+  "pool_mb": 174,
+  "test_mb": 64,
+  "rows": [
+    {
+      "name": "1. DEFAULT (GDDR7 L1 VRAM)",
+      "supported": true,
+      "error": null,
+      "open_ms": 2.8413000000000004,
+      "cpu_seq_write_gbs": 0.0,
+      "cpu_stride_write_gbs": 0.0,
+      "cpu_read_gbs": 0.0,
+      "gpu_srv_read_gbs": 4678.532069157836,
+      "gpu_uav_write_gbs": 923.9318225624363,
+      "cpu_to_gpu_coherent": false,
+      "gpu_uav_to_cpu_coherent": false,
+      "guest_vp_allowed": false
+    },
+    {
+      "name": "2. GPU_UPLOAD (ReBAR L1 WC)",
+      "supported": true,
+      "error": null,
+      "open_ms": 3.2565,
+      "cpu_seq_write_gbs": 11.400372714068512,
+      "cpu_stride_write_gbs": 7.624880869871496,
+      "cpu_read_gbs": 0.008764228824658755,
+      "gpu_srv_read_gbs": 3694.2014752834966,
+      "gpu_uav_write_gbs": 930.9039256484949,
+      "cpu_to_gpu_coherent": false,
+      "gpu_uav_to_cpu_coherent": true,
+      "guest_vp_allowed": false
+    },
+    {
+      "name": "3. OpenExistingFromFileMapping (WB)",
+      "supported": true,
+      "error": null,
+      "open_ms": 8.1345,
+      "cpu_seq_write_gbs": 10.174021618835372,
+      "cpu_stride_write_gbs": 19.023674117330234,
+      "cpu_read_gbs": 15.803707611152976,
+      "gpu_srv_read_gbs": 12.876622940540118,
+      "gpu_uav_write_gbs": 12.922981883640741,
+      "cpu_to_gpu_coherent": true,
+      "gpu_uav_to_cpu_coherent": true,
+      "guest_vp_allowed": true
+    },
+    {
+      "name": "4. port.rs Alias OpenFromAddr1 (WB)",
+      "supported": true,
+      "error": null,
+      "open_ms": 55.378099999999996,
+      "cpu_seq_write_gbs": 9.5996658441512,
+      "cpu_stride_write_gbs": 17.57535689499391,
+      "cpu_read_gbs": 17.947385537013265,
+      "gpu_srv_read_gbs": 12.831105681077288,
+      "gpu_uav_write_gbs": 13.0154663828338,
+      "cpu_to_gpu_coherent": true,
+      "gpu_uav_to_cpu_coherent": true,
+      "guest_vp_allowed": true
+    },
+    {
+      "name": "5. inplace.rs Private Addr1 (WB)",
+      "supported": true,
+      "error": null,
+      "open_ms": 13.3124,
+      "cpu_seq_write_gbs": 17.869964318048677,
+      "cpu_stride_write_gbs": 18.528891036348828,
+      "cpu_read_gbs": 21.811253250130004,
+      "gpu_srv_read_gbs": 12.817426035457753,
+      "gpu_uav_write_gbs": 13.04405860382088,
+      "cpu_to_gpu_coherent": true,
+      "gpu_uav_to_cpu_coherent": true,
+      "guest_vp_allowed": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5080",
+  "rebar_wcbar_ok": true,
+  "m0_baseline_wall_ms": 14.9302,
+  "m0_baseline_sum_ms": 16.3285,
+  "m0_baseline_p90_ms": 17.4581,
+  "m1_shard64_4mb_wall_ms": 14.0262,
+  "m1_shard64_4mb_sum_ms": 14.0737,
+  "m1_speedup_wall": 1.0644508134776347,
+  "m2_avx2_nt_wall_ms": 13.8901,
+  "m2_avx2_nt_sum_ms": 14.1086,
+  "m2_speedup_wall": 1.0748806704055405,
+  "m3_lockfree_wall_ms": 14.6633,
+  "m3_lockfree_sum_ms": 14.9704,
+  "pure_wcbar_33mb_memcpy_ms": 12.2346,
+  "pure_wcbar_33mb_avx2_nt_ms": 12.2587,
+  "pure_ram_33mb_memcpy_ms": 2.9258,
+  "ww_desc_28mb_42c_ms": 0.8317,
+  "ww_desc_8_5mb_42c_ms": 0.3148,
+  "ww_desc_8_5mb_21c_ms": 0.1575,
+  "verified_ok": true
+}

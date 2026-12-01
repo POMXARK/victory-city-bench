@@ -1,0 +1,62 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5080",
+  "p1_open_heap_on_write_watch_ok": true,
+  "p1_open_heap_detail": "OK (OpenExistingHeapFromAddress1 + CreatePlacedResource succeeded on MEM_PRIVATE|MEM_WRITE_WATCH!)",
+  "p1_get_write_watch_after_open_ok": true,
+  "p1_pages_detected": 64,
+  "p1_pages_expected": 64,
+  "rows": [
+    {
+      "mode": "M1. Emulated (MEM_MAPPED+VP+VEH+memcpy->L1)",
+      "cpu_frame_ms": 16.11883333333333,
+      "cpu_write_ms": 3.3934799999999994,
+      "track_ms": 0.7400333333333334,
+      "memcpy_ms": 1.2986433333333331,
+      "gpu_submit_ms": 10.682396666666667,
+      "gpu_ts_ms": 0.2888095999999999,
+      "vp_calls_per_f": 224.0,
+      "veh_faults_per_f": 224.0,
+      "missed_writes": 0,
+      "verified_ok": true
+    },
+    {
+      "mode": "M2. H_A Combo (MEM_WRITE_WATCH+L0 DMA->L1)",
+      "cpu_frame_ms": 5.960249999999999,
+      "cpu_write_ms": 2.214746666666666,
+      "track_ms": 0.6259199999999999,
+      "memcpy_ms": 0.0004600000000000001,
+      "gpu_submit_ms": 3.1153466666666674,
+      "gpu_ts_ms": 1.3129429333333331,
+      "vp_calls_per_f": 0.0,
+      "veh_faults_per_f": 0.0,
+      "missed_writes": 0,
+      "verified_ok": true
+    },
+    {
+      "mode": "M3. H_B WriteWatch (MEM_WRITE_WATCH+memcpy->L1)",
+      "cpu_frame_ms": 6.586256666666669,
+      "cpu_write_ms": 2.32244,
+      "track_ms": 0.59785,
+      "memcpy_ms": 1.2961566666666664,
+      "gpu_submit_ms": 2.3653900000000005,
+      "gpu_ts_ms": 0.2903850666666667,
+      "vp_calls_per_f": 0.0,
+      "veh_faults_per_f": 0.0,
+      "missed_writes": 0,
+      "verified_ok": true
+    },
+    {
+      "mode": "M4. H_C Alias+GPU Diff (MEM_MAPPED L0 CS->L1)",
+      "cpu_frame_ms": 32.50975999999999,
+      "cpu_write_ms": 0.06988666666666667,
+      "track_ms": 0.0024233333333333333,
+      "memcpy_ms": 0.00047333333333333326,
+      "gpu_submit_ms": 32.42450999999999,
+      "gpu_ts_ms": 27.556795733333335,
+      "vp_calls_per_f": 0.0,
+      "veh_faults_per_f": 0.0,
+      "missed_writes": 0,
+      "verified_ok": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5080",
+  "t0_full_174mb_ww_ms": 2.2546,
+  "t1_subspans_32mb_ww_ms": 0.5437,
+  "t2_parallel_4t_ww_ms": 2.9853,
+  "t2_scaling_factor": 0.7552339798345225,
+  "t3_l0_open_ok": true,
+  "t3_vp_ro_after_open_ok": 0,
+  "t3_vp_ro_after_open_total": 112,
+  "t3_gpu_dma_rw_ok": true,
+  "t3_gpu_dma_ro_ok": true,
+  "t3_veh_wake_and_ww_ok": false,
+  "t3_hot_62mb_ww_ms": 0.8195,
+  "t4_copy1_8mb_ms": 0.5468,
+  "t4_small_l0_dma_all_ok": true,
+  "missed_writes": 0
+}

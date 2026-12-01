@@ -1,0 +1,67 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5080",
+  "fills_per_frame": 3760,
+  "unique_places_per_frame": 384,
+  "card_steps": [
+    {
+      "variant": "A_baseline_6T_RwLock_GetGPUVA_staged_kept_Box",
+      "ms_per_frame": 5.374375,
+      "speedup_vs_base": 1.0,
+      "d3d_calls_per_frame": 18800
+    },
+    {
+      "variant": "B_1T_hoist_RwLock_baseGpu_noBox_still_CreateEach",
+      "ms_per_frame": 1.613645,
+      "speedup_vs_base": 3.3305807659057596,
+      "d3d_calls_per_frame": 15040
+    },
+    {
+      "variant": "C_unique_cache_CopyDescriptorsSimple_with_kept",
+      "ms_per_frame": 0.88941,
+      "speedup_vs_base": 6.042629383523908,
+      "d3d_calls_per_frame": 8288
+    },
+    {
+      "variant": "D_unique_cache_1x_CopyDescriptors_per_submit_with_kept",
+      "ms_per_frame": 0.17453000000000002,
+      "speedup_vs_base": 30.793416604595194,
+      "d3d_calls_per_frame": 784
+    },
+    {
+      "variant": "E_unique_cache_1x_CopyDescriptors_no_kept_mutex",
+      "ms_per_frame": 0.14386749999999998,
+      "speedup_vs_base": 37.35642170747389,
+      "d3d_calls_per_frame": 784
+    }
+  ],
+  "wide_spin": [
+    {
+      "spin_us": 0,
+      "flushes_per_frame": 41,
+      "workers": 6,
+      "total_ms_per_frame": 6.75817,
+      "wakeup_overhead_ms": 0.6081699999999994
+    },
+    {
+      "spin_us": 50,
+      "flushes_per_frame": 41,
+      "workers": 6,
+      "total_ms_per_frame": 8.0939975,
+      "wakeup_overhead_ms": 1.9439975
+    },
+    {
+      "spin_us": 200,
+      "flushes_per_frame": 41,
+      "workers": 6,
+      "total_ms_per_frame": 6.2208825,
+      "wakeup_overhead_ms": 0.07088249999999974
+    },
+    {
+      "spin_us": 500,
+      "flushes_per_frame": 41,
+      "workers": 6,
+      "total_ms_per_frame": 6.225420000000001,
+      "wakeup_overhead_ms": 0.07542000000000026
+    }
+  ]
+}

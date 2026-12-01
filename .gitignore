@@ -1,0 +1,12 @@
+/target/
+*.pdb
+*.log
+
+# Third-party upstream reference mirrors (downloaded locally for research; not re-hosted in git)
+docs/references/amd-rdna2/
+docs/references/detours/
+docs/references/directstorage/
+docs/references/directx-specs/
+docs/references/emulators/
+docs/references/gdk-public/
+docs/references/win32-vm/

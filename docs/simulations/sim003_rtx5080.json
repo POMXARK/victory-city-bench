@@ -1,0 +1,48 @@
+[
+  {
+    "sim_id": "SIM-003",
+    "mode": "broken",
+    "adapter": "NVIDIA GeForce RTX 5080",
+    "probe_slot": 91211,
+    "probe_mapped_bytes": 176128,
+    "probe_total_bytes": 700416,
+    "probe_looks_at_t28": 0,
+    "probe_uploaded_at_t28": false,
+    "probe_upload_latency_frames": null,
+    "fresh_uploaded_total": 616,
+    "again_checked_total": 199037,
+    "fresh_latency_mean_frames": 2.832792207792208,
+    "fresh_latency_max_frames": 60,
+    "sampled_rgb_at_t28": [
+      0.5019608,
+      0.5019608,
+      0.5019608
+    ],
+    "is_neutral_gray_at_t28": true,
+    "gpu_upload_and_sample_us": 1667.8999999999999,
+    "passed": true
+  },
+  {
+    "sim_id": "SIM-003",
+    "mode": "fixed",
+    "adapter": "NVIDIA GeForce RTX 5080",
+    "probe_slot": 91211,
+    "probe_mapped_bytes": 176128,
+    "probe_total_bytes": 700416,
+    "probe_looks_at_t28": 1,
+    "probe_uploaded_at_t28": true,
+    "probe_upload_latency_frames": 0,
+    "fresh_uploaded_total": 7260,
+    "again_checked_total": 960,
+    "fresh_latency_mean_frames": 14.796005509641873,
+    "fresh_latency_max_frames": 25,
+    "sampled_rgb_at_t28": [
+      0.12941177,
+      0.8901961,
+      0.7764706
+    ],
+    "is_neutral_gray_at_t28": false,
+    "gpu_upload_and_sample_us": 657.8000000000001,
+    "passed": true
+  }
+]

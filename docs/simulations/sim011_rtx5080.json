@@ -1,0 +1,31 @@
+{
+  "sim": "SIM-011: submit_steps_overhead",
+  "adapter": "NVIDIA GeForce RTX 5080",
+  "frames": 40,
+  "rows": [
+    {
+      "component": "H1: title_written_ranges (2400 copies x 600 ahead)",
+      "baseline_ms": 1.54255,
+      "optimized_ms": 0.321525,
+      "delta_ms": -1.221025,
+      "speedup": 4.797605162895576,
+      "verified_ok": true
+    },
+    {
+      "component": "H2: prepare_prelude(677) + record_preludes(139 D3D12)",
+      "baseline_ms": 0.42979,
+      "optimized_ms": 0.26933500000000005,
+      "delta_ms": -0.16045499999999996,
+      "speedup": 1.5957450758349265,
+      "verified_ok": true
+    },
+    {
+      "component": "H3: refresh_front + 15714 batch.add ahead lookups",
+      "baseline_ms": 1.3981949999999999,
+      "optimized_ms": 0.5393075,
+      "delta_ms": -0.8588874999999998,
+      "speedup": 2.592574737047046,
+      "verified_ok": true
+    }
+  ]
+}

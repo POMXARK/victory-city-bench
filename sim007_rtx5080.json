@@ -1,0 +1,55 @@
+{
+  "sim": "SIM-007: chunked_cold_ww_ro",
+  "results": [
+    {
+      "mode": "baseline_no_cold_ww",
+      "ww_ms_per_frame": 3.46384,
+      "ww_calls_per_frame": 64.0,
+      "ww_mb_per_frame": 4071.015625,
+      "skipped_mb_per_frame": 0.0,
+      "promotes_total": 0,
+      "veh_wakes_total": 0,
+      "race_aborts_total": 0,
+      "missed_writes": 0,
+      "pass": true
+    },
+    {
+      "mode": "broken_whole_range",
+      "ww_ms_per_frame": 3.827535,
+      "ww_calls_per_frame": 64.0,
+      "ww_mb_per_frame": 4071.015625,
+      "skipped_mb_per_frame": 0.0,
+      "promotes_total": 0,
+      "veh_wakes_total": 0,
+      "race_aborts_total": 0,
+      "missed_writes": 0,
+      "pass": true
+    },
+    {
+      "mode": "chunked_1m_hole1m",
+      "ww_ms_per_frame": 0.830955,
+      "ww_calls_per_frame": 88.3,
+      "ww_mb_per_frame": 456.90625,
+      "skipped_mb_per_frame": 3614.109375,
+      "promotes_total": 234,
+      "veh_wakes_total": 6,
+      "race_aborts_total": 0,
+      "missed_writes": 0,
+      "pass": true
+    },
+    {
+      "mode": "chunked_1m_hole4m",
+      "ww_ms_per_frame": 1.132425,
+      "ww_calls_per_frame": 88.3,
+      "ww_mb_per_frame": 456.90625,
+      "skipped_mb_per_frame": 3614.109375,
+      "promotes_total": 234,
+      "veh_wakes_total": 6,
+      "race_aborts_total": 0,
+      "missed_writes": 0,
+      "pass": true
+    }
+  ],
+  "speedup_hole4m_vs_baseline": 3.0587809347197386,
+  "speedup_hole4m_vs_whole_range": 3.379945691767667
+}

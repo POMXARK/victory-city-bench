@@ -1,0 +1,36 @@
+[
+  {
+    "sim_id": "SIM-002",
+    "mode": "broken",
+    "adapter": "NVIDIA GeForce RTX 5080",
+    "bg_threads": 14,
+    "total_mb_per_frame": 44.07440185546875,
+    "cpu_copied_mb_per_frame": 88.1488037109375,
+    "submit_thread_ms_mean": 12.789905,
+    "submit_thread_ms_p50": 12.154099999999998,
+    "copy1_shadow_ms_mean": 6.80532,
+    "copy2_upload_ms_mean": 4.5173950000000005,
+    "record_submit_ms_mean": 1.46719,
+    "frame_wall_ms_mean": 17.915774999999993,
+    "gpu_hash_cmp_dispatches_per_frame": 420,
+    "missed_writes": 0,
+    "passed": true
+  },
+  {
+    "sim_id": "SIM-002",
+    "mode": "fixed",
+    "adapter": "NVIDIA GeForce RTX 5080",
+    "bg_threads": 14,
+    "total_mb_per_frame": 44.07440185546875,
+    "cpu_copied_mb_per_frame": 37.5146484375,
+    "submit_thread_ms_mean": 5.526735,
+    "submit_thread_ms_p50": 5.320899999999999,
+    "copy1_shadow_ms_mean": 1.61985,
+    "copy2_upload_ms_mean": 3.8400299999999996,
+    "record_submit_ms_mean": 0.066855,
+    "frame_wall_ms_mean": 6.389339999999999,
+    "gpu_hash_cmp_dispatches_per_frame": 60,
+    "missed_writes": 0,
+    "passed": true
+  }
+]
